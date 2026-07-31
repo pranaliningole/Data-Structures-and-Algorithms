@@ -1,198 +1,110 @@
-# 🚀 Data Structures and Algorithms in C++
+# 📚 Data Structures and Algorithms in C++
 
-Welcome to my **Data Structures and Algorithms (DSA)** repository.
+A comprehensive collection of **Data Structures and Algorithms** solutions implemented in **C++**, following a structured learning approach. This repository documents my journey of mastering DSA through consistent problem-solving, clean code, and optimized solutions.
 
-This repository represents my journey of learning, practicing, and mastering **Data Structures and Algorithms using C++**. I am following a structured learning path, starting with programming fundamentals and gradually progressing toward advanced data structures and algorithms.
-
-The primary goal of this repository is to strengthen my **problem-solving abilities, logical thinking, algorithmic knowledge, and coding skills** while building a strong foundation for a career as a **Software Engineer**.
+The primary goal of this repository is to strengthen problem-solving skills, build a solid understanding of algorithms and data structures, and prepare for technical interviews and competitive programming.
 
 ---
 
-## 📚 About This Repository
+# ✨ Repository Highlights
 
-This repository contains my continuous practice and learning in:
-
-* 📖 Programming fundamentals
-* 💻 C++ implementations
-* 🧠 Data Structures and Algorithms
-* ⚡ Problem-solving techniques
-* 🗂️ Topic-wise practice
-* 🚀 Algorithm implementations
-
-The repository is actively maintained and will continue to grow as I learn and practice new concepts.
+* 💻 Well-structured C++ implementations
+* ⚡ Focus on optimal time and space complexity
+* 📝 Clean, readable, and maintainable code
+* 🎯 Covers fundamental to advanced DSA topics
+* 📈 Regularly updated with new solutions
 
 ---
 
-# 🗺️ DSA Learning Roadmap
+# 🛠️ Technologies
 
-## ✅ 1. Learning Basics
-
-This section covers the fundamental concepts required to begin the journey of Data Structures and Algorithms.
-
-📂 **Status:** In Progress
+* **C++** – Core programming language
+* **Git** – Version control
+* **GitHub** – Repository hosting and version management
 
 ---
 
-## ✅ 2. Sorting Techniques
+# 🎯 Learning Goals
 
-This section focuses on understanding and implementing fundamental sorting techniques.
+This repository is built with the following objectives:
 
-📂 **Status:** In Progress
-
----
-
-## 🔜 3. Arrays
-
-📂 **Status:** Coming Soon
+* Build a strong foundation in Data Structures and Algorithms.
+* Improve analytical thinking and problem-solving skills.
+* Write clean, efficient, and optimized C++ code.
+* Prepare for technical interviews and coding assessments.
+* Track and document my learning journey.
 
 ---
 
-## 🔜 4. Binary Search
+# 📂 Topics Covered
 
-📂 **Status:** Coming Soon
+### ✅ Completed
 
----
+* Basics
+* Sorting
+* Arrays
 
-## 🔜 5. Strings
+### 🚧 In Progress
 
-📂 **Status:** Coming Soon
+* Binary Search *(Almost completed — only a few problems are remaining.)*
+* Bit Manipulation *(Almost completed — only a few problems are remaining.)*
+* Strings *(Actively adding solutions.)*
+* Linked Lists *(Actively adding solutions.)*
 
----
+### 🚀 Upcoming
 
-## 🔜 6. Linked Lists
-
-📂 **Status:** Coming Soon
-
----
-
-## 🔜 7. Recursion and Backtracking
-
-📂 **Status:** Coming Soon
-
----
-
-## 🔜 8. Bit Manipulation
-
-📂 **Status:** Coming Soon
-
----
-
-## 🔜 9. Stacks and Queues
-
-📂 **Status:** Coming Soon
+* Recursion
+* Stack & Queue
+* Sliding Window
+* Two Pointers
+* Heaps
+* Greedy Algorithms
+* Binary Trees
+* Binary Search Trees
+* Graphs
+* Dynamic Programming
+* Tries
+* Additional Advanced Topics
 
 ---
 
-## 🔜 10. Sliding Window and Two Pointers
+# 📈 Progress
 
-📂 **Status:** Coming Soon
+This repository is continuously updated as I learn and solve new problems.
 
----
+While some topics are nearly complete, others are currently in progress. Advanced topics such as **Recursion**, **Dynamic Programming**, and **Graphs** require additional practice and will be added gradually with well-tested and optimized solutions.
 
-## 🔜 11. Hashing
-
-📂 **Status:** Coming Soon
+The objective is **quality over quantity**, ensuring every solution is correct, readable, and efficient.
 
 ---
 
-## 🔜 12. Greedy Algorithms
+# 📌 Coding Principles
 
-📂 **Status:** Coming Soon
+Every solution in this repository aims to follow these principles:
 
----
-
-## 🔜 13. Binary Trees
-
-📂 **Status:** Coming Soon
-
----
-
-## 🔜 14. Binary Search Trees
-
-📂 **Status:** Coming Soon
+* ✔️ Correctness
+* ✔️ Readability
+* ✔️ Optimal Time Complexity
+* ✔️ Optimal Space Complexity
+* ✔️ Clean Code Practices
+* ✔️ Consistent Coding Style
 
 ---
 
-## 🔜 15. Graphs
+# 🤝 Connect With Me
 
-📂 **Status:** Coming Soon
+I'm always happy to connect with developers, students, and technology enthusiasts.
 
----
-
-## 🔜 16. Dynamic Programming
-
-📂 **Status:** Coming Soon
+* 💼 **LinkedIn:** https://www.linkedin.com/in/pranali-n-ingole/
+* 🐙 **GitHub:** https://github.com/pranaliningole
+* 📂 **Repository:** https://github.com/pranaliningole/Data-Structures-and-Algorithms
 
 ---
 
-## 🔜 17. Tries
+# ⭐ Support
 
-📂 **Status:** Coming Soon
+If you find this repository helpful, please consider giving it a **⭐ Star**.
 
----
+Your support motivates me to continue learning, improving, and sharing high-quality Data Structures and Algorithms solutions.
 
-# 📊 Learning Progress
-
-| Topic                           | Status         |
-| ------------------------------- | -------------- |
-| Learning Basics                 | 🔄 In Progress |
-| Sorting Techniques              | 🔄 In Progress |
-| Arrays                          | 🔜 Coming Soon |
-| Binary Search                   | 🔜 Coming Soon |
-| Strings                         | 🔜 Coming Soon |
-| Linked Lists                    | 🔜 Coming Soon |
-| Recursion and Backtracking      | 🔜 Coming Soon |
-| Bit Manipulation                | 🔜 Coming Soon |
-| Stacks and Queues               | 🔜 Coming Soon |
-| Sliding Window and Two Pointers | 🔜 Coming Soon |
-| Hashing                         | 🔜 Coming Soon |
-| Greedy Algorithms               | 🔜 Coming Soon |
-| Binary Trees                    | 🔜 Coming Soon |
-| Binary Search Trees             | 🔜 Coming Soon |
-| Graphs                          | 🔜 Coming Soon |
-| Dynamic Programming             | 🔜 Coming Soon |
-| Tries                           | 🔜 Coming Soon |
-
----
-
-## 🛠️ Technologies
-
-* **C++**
-* **GitHub**
-
----
-
-## 🎯 Learning Goals
-
-Through this repository, I aim to:
-
-* Build a strong foundation in Data Structures and Algorithms
-* Improve my problem-solving and logical thinking skills
-* Learn to design efficient and optimized solutions
-* Practice consistently and follow a structured learning path
-* Prepare for technical interviews and software engineering opportunities
-
----
-
-## 📈 Continuous Learning
-
-This repository is a work in progress.
-
-I have started with the **fundamentals and sorting techniques** and will continue adding new topics, implementations, and problem solutions as I progress through my DSA journey.
-
-> **Learn. Practice. Solve. Improve. Repeat.**
-
----
-
-## 🤝 Connect With Me
-
-I am always open to connecting with fellow developers, learners, and technology enthusiasts.
-
-* 💼 **LinkedIn:** [www.linkedin.com/in/pranali-n-ingole](https://www.linkedin.com/in/pranali-n-ingole/)
-* 🐙 **GitHub:** [Data Structures and Algorithms](https://github.com/pranaliningole/Data-Structures-and-Algorithms)
-
----
-
-⭐ **Thank you for visiting my repository!**
-
-🚀 **This repository represents my continuous journey toward becoming a skilled Software Engineer through consistent learning and problem-solving.**
+Thank you for visiting!
