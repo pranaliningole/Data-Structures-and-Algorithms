@@ -1,48 +1,34 @@
-# 📚 Data Structures and Algorithms in C++
+# Data Structures and Algorithms in C++
 
-A comprehensive collection of **Data Structures and Algorithms** solutions implemented in **C++**, following a structured learning approach. This repository documents my journey of mastering DSA through consistent problem-solving, clean coding practices, and optimized solutions.
+My practice repository for Data Structures and Algorithms, written in C++. I am using it to build problem-solving skills and prepare for technical interviews.
 
-The primary objective of this repository is to build a strong foundation in Data Structures and Algorithms, improve problem-solving skills, and prepare for technical interviews, coding assessments, and competitive programming.
+## Current Status
 
----
+I started this repository about five months ago, covered the topics below, and then paused to focus on learning Python. I am now coming back to it, cleaning up the older files, and adding new problems.
 
-# ✨ Repository Highlights
+| Topic | Status |
+|-------|--------|
+| Basics | Done |
+| Sorting | Done |
+| Arrays | Done |
+| Strings | Done |
+| Binary Search | Done |
+| Linked Lists | Done |
+| Bit Manipulation | Done |
+| Stack & Queue | Done |
+| Sliding Window | Planned |
+| Two Pointers | Planned |
+| Heaps | Planned |
+| Greedy Algorithms | Planned |
+| Binary Trees and BSTs | Planned |
+| Graphs | Planned |
+| Dynamic Programming | Planned |
+| Tries | Planned |
 
-* 💻 Well-structured C++ implementations
-* ⚡ Optimized solutions with efficient time and space complexity
-* 📝 Clean, readable, and maintainable code
-* 🎯 Covers fundamental to advanced DSA topics
-* 📈 Regularly updated with new solutions
-* 🚀 Focused on interview preparation and problem-solving techniques
+## Repository Structure
 
----
-
-# 🛠️ Technologies
-
-* **C++** – Core programming language
-* **Git** – Version control
-* **GitHub** – Repository hosting and version management
-
----
-
-# 🎯 Learning Goals
-
-This repository is built with the following objectives:
-
-* Build a strong foundation in Data Structures and Algorithms.
-* Strengthen analytical thinking and problem-solving skills.
-* Write clean, efficient, and optimized C++ code.
-* Prepare for technical interviews and coding assessments.
-* Track and document my continuous learning journey.
-* Follow industry-standard coding practices and maintain code quality.
-
----
-
-# 📂 Repository Structure
-
-```text
+```
 Data-Structures-and-Algorithms/
-│
 ├── Basics
 ├── Sorting
 ├── Arrays
@@ -50,120 +36,31 @@ Data-Structures-and-Algorithms/
 ├── Strings
 ├── Linked Lists
 ├── Bit Manipulation
-├── Stack & Queue
-├── Sliding Window
-├── Two Pointers
-├── Heaps
-├── Greedy Algorithms
-├── Binary Trees
-├── Binary Search Trees
-├── Graphs
-├── Dynamic Programming
-├── Tries
-└── More Topics...
+└── Stack & Queue
 ```
 
----
+More folders will be added as I start each new topic.
 
-# 📚 Topics Covered
+## How I Write Solutions
 
-## ✅ Completed
+For each problem I try to:
 
-* Basics
-* Sorting
-* Arrays
-* Strings
+- Write a short comment at the top with the problem and my approach
+- Note the time and space complexity
+- Start with a simple (brute force) approach, then improve it where possible
+- Write my own `main` with test cases, including edge cases
 
----
+## A Note on the Older Files
 
-## 🚧 In Progress
+In my early files, I wrote the solution functions myself, but the `main` test code was generated with AI assistance. I realised I should write and understand my own tests, so I am rewriting them file by file. New problems are written with my own tests from the start.
 
-* Binary Search *(Most solutions added — only a few remaining.)*
-* Bit Manipulation *(Most solutions added — only a few remaining.)*
-* Linked Lists *(Most solutions added — only a few remaining.)*
-* Stack & Queue *(Currently adding the remaining solutions.)*
+## Next Steps
 
----
+1. Review and re-test the existing solutions
+2. Add more problems to the current topics
+3. Move on to Sliding Window, Two Pointers and Heaps
 
-## 🚀 Upcoming
+## Connect With Me
 
-* Sliding Window
-* Two Pointers
-* Heaps
-* Greedy Algorithms
-* Binary Trees
-* Binary Search Trees
-* Graphs
-* Dynamic Programming
-* Tries
-* Additional Advanced Topics
-
----
-
-# 📈 Repository Progress
-
-This repository is actively maintained and updated as I continue learning Data Structures and Algorithms.
-
-### Current Progress
-
-* ✅ Basics, Sorting, Arrays, and Strings are fully completed.
-* 🚧 Binary Search, Bit Manipulation, Linked Lists, and Stack & Queue are nearly complete, with only a few solutions remaining.
-* 📌 Remaining advanced topics will be added progressively as they are completed.
-
-The focus of this repository is **quality over quantity**. Every solution is carefully implemented, tested, and optimized before being added.
-
----
-
-# 📌 Coding Principles
-
-Every solution in this repository follows these principles:
-
-* ✔️ Correctness
-* ✔️ Readability
-* ✔️ Optimal Time Complexity
-* ✔️ Optimal Space Complexity
-* ✔️ Clean Code Practices
-* ✔️ Consistent Coding Style
-* ✔️ Meaningful Variable Naming
-* ✔️ Well-Structured Implementations
-
----
-
-# 🎯 What You'll Find
-
-This repository contains solutions that emphasize:
-
-* Standard algorithms and data structures
-* Multiple approaches whenever applicable
-* Optimized solutions with explanations through code
-* Interview-oriented coding patterns
-* Consistent C++ coding style
-* Continuous improvements and refinements
-
----
-
-# 📅 Update Policy
-
-This repository is updated regularly as I solve new problems and learn new concepts.
-
-New topics and optimized solutions will continue to be added, making this repository a growing collection of C++ implementations for Data Structures and Algorithms.
-
----
-
-# 🤝 Connect With Me
-
-I'm always happy to connect with developers, students, and technology enthusiasts.
-
-* 💼 **LinkedIn:** https://www.linkedin.com/in/pranali-n-ingole/
-* 🐙 **GitHub:** https://github.com/pranaliningole
-* 📂 **Repository:** https://github.com/pranaliningole/Data-Structures-and-Algorithms
-
----
-
-# ⭐ Support
-
-If you find this repository helpful, please consider giving it a **⭐ Star**.
-
-Your support motivates me to continue learning, improving, and sharing high-quality Data Structures and Algorithms solutions.
-
-Thank you for visiting, and happy coding! 🚀
+- LinkedIn: https://www.linkedin.com/in/pranali-n-ingole/
+- GitHub: https://github.com/pranaliningole
